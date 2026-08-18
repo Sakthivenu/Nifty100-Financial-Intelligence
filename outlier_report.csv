@@ -1,0 +1,2 @@
+company_id,broad_sector,cluster_id,return_on_equity_pct,debt_to_equity,revenue_cagr_5yr,fcf_cagr_5yr,operating_profit_margin_pct,net_profit_margin,current_ratio,dividend_yield,price_to_earnings,roce_pct,cluster_name
+COMP_001,Energy,2,999.0,8.937822902411742,37.91652091217202,24.771573204658814,1.4157120274128752,18.277066066298968,24.10889108255539,29.352868617638183,5.295018241030235,13.186975810561272,Value Cyclicals

@@ -1,0 +1,86 @@
+company_id,type,rule_id,text,confidence_pct
+COMP_001,Pro,P4,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,84.5
+COMP_001,Pro,P6,Net profit compounding at above 20% over 5 years creates significant shareholder value,69.3
+COMP_001,Pro,P8,Consistent dividend yield above 2% backed by positive free cash flow,96.8
+COMP_001,Pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,67.1
+COMP_001,Con,C3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,96.2
+COMP_001,Con,C5,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,93.9
+COMP_001,Con,C8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,62.9
+COMP_001,Con,C9,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,83.0
+COMP_001,Con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,90.9
+COMP_001,Con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,77.8
+COMP_002,Pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,76.5
+COMP_002,Pro,P2,Strong free cash flow generation over 5 years signals healthy business fundamentals,62.1
+COMP_002,Pro,P9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,94.9
+COMP_002,Pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0
+COMP_002,Pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,81.7
+COMP_002,Con,C3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,67.0
+COMP_002,Con,C8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,67.5
+COMP_002,Con,C9,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,86.3
+COMP_003,Pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,94.9
+COMP_003,Pro,P2,Strong free cash flow generation over 5 years signals healthy business fundamentals,94.4
+COMP_003,Pro,P6,Net profit compounding at above 20% over 5 years creates significant shareholder value,89.0
+COMP_003,Pro,P7,Very high interest coverage ratio reflects negligible financial stress from debt servicing,82.1
+COMP_003,Pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,94.9
+COMP_003,Pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,80.3
+COMP_003,Con,C8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,83.2
+COMP_004,Pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,77.4
+COMP_004,Pro,P2,Strong free cash flow generation over 5 years signals healthy business fundamentals,84.6
+COMP_004,Pro,P4,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,82.6
+COMP_004,Pro,P5,Operating profit margin above 25% indicates strong pricing power and cost discipline,61.2
+COMP_004,Pro,P6,Net profit compounding at above 20% over 5 years creates significant shareholder value,85.6
+COMP_004,Pro,P9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,61.9
+COMP_004,Pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,66.3
+COMP_004,Pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,87.3
+COMP_004,Pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,82.5
+COMP_004,Con,C3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,92.5
+COMP_004,Con,C5,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,82.9
+COMP_004,Con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,78.4
+COMP_005,Pro,P4,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,68.4
+COMP_005,Pro,P8,Consistent dividend yield above 2% backed by positive free cash flow,63.3
+COMP_005,Pro,P9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,62.2
+COMP_005,Pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,98.7
+COMP_005,Con,C3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,69.7
+COMP_005,Con,C5,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,94.6
+COMP_005,Con,C7,"Dividend payout ratio above 100% means the company is paying dividends from reserves, which is unsustainable",81.6
+COMP_005,Con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,89.7
+COMP_006,Pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,75.1
+COMP_006,Pro,P4,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,78.8
+COMP_006,Pro,P5,Operating profit margin above 25% indicates strong pricing power and cost discipline,74.6
+COMP_006,Pro,P7,Very high interest coverage ratio reflects negligible financial stress from debt servicing,86.1
+COMP_006,Pro,P8,Consistent dividend yield above 2% backed by positive free cash flow,64.0
+COMP_006,Pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.3
+COMP_006,Con,C1,Debt-to-equity ratio of 3.1 is elevated for a non-financial company and warrants monitoring,97.0
+COMP_006,Con,C3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,97.7
+COMP_006,Con,C7,"Dividend payout ratio above 100% means the company is paying dividends from reserves, which is unsustainable",95.7
+COMP_006,Con,C9,Earnings per share declining for 3 consecutive years reflects deteriorating profitability,68.5
+COMP_007,Pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,96.4
+COMP_007,Pro,P2,Strong free cash flow generation over 5 years signals healthy business fundamentals,71.4
+COMP_007,Pro,P8,Consistent dividend yield above 2% backed by positive free cash flow,98.3
+COMP_007,Pro,P9,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,98.2
+COMP_007,Con,C3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,92.7
+COMP_008,Pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,64.7
+COMP_008,Pro,P2,Strong free cash flow generation over 5 years signals healthy business fundamentals,69.3
+COMP_008,Pro,P7,Very high interest coverage ratio reflects negligible financial stress from debt servicing,92.6
+COMP_008,Pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,65.8
+COMP_008,Con,C1,Debt-to-equity ratio of 2.1 is elevated for a non-financial company and warrants monitoring,77.8
+COMP_008,Con,C3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,96.8
+COMP_008,Con,C8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,84.8
+COMP_008,Con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,78.5
+COMP_009,Pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,80.8
+COMP_009,Pro,P2,Strong free cash flow generation over 5 years signals healthy business fundamentals,99.5
+COMP_009,Con,C2,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,75.9
+COMP_009,Con,C3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,93.9
+COMP_009,Con,C4,Company reported a net loss in the most recent financial year,87.0
+COMP_009,Con,C5,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,84.9
+COMP_009,Con,C8,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,85.1
+COMP_010,Pro,P1,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,68.0
+COMP_010,Pro,P2,Strong free cash flow generation over 5 years signals healthy business fundamentals,64.7
+COMP_010,Pro,P7,Very high interest coverage ratio reflects negligible financial stress from debt servicing,90.5
+COMP_010,Pro,P10,Return on equity improving for 3 consecutive years shows strengthening business quality,90.5
+COMP_010,Pro,P11,Revenue growing slower than profits shows improving operating leverage and scale benefits,93.4
+COMP_010,Pro,P12,Growing asset base funded by internal accruals reflects self-sustaining growth,95.7
+COMP_010,Con,C3,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,75.6
+COMP_010,Con,C5,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,75.1
+COMP_010,Con,C10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,89.9
+COMP_010,Con,C11,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,82.5

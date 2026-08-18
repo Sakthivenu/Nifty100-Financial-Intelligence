@@ -1,0 +1,80 @@
+company_id,pattern_previous_year,pattern_latest_year,transition_text
+COMP_001,Capital Returner,Dividend Payer,Moved from Capital Returner to Dividend Payer
+COMP_002,Distress Signal,Conservative,Moved from Distress Signal to Conservative
+COMP_003,Aggressive Growth,Conservative,Moved from Aggressive Growth to Conservative
+COMP_004,Capital Returner,Conservative,Moved from Capital Returner to Conservative
+COMP_005,Deleveraging,Dividend Payer,Moved from Deleveraging to Dividend Payer
+COMP_006,Erratic,Distress Signal,Moved from Erratic to Distress Signal
+COMP_007,Aggressive Growth,Conservative,Moved from Aggressive Growth to Conservative
+COMP_011,Deleveraging,Dividend Payer,Moved from Deleveraging to Dividend Payer
+COMP_012,Capital Returner,Distress Signal,Moved from Capital Returner to Distress Signal
+COMP_013,Deleveraging,Dividend Payer,Moved from Deleveraging to Dividend Payer
+COMP_014,Deleveraging,Dividend Payer,Moved from Deleveraging to Dividend Payer
+COMP_015,Erratic,Conservative,Moved from Erratic to Conservative
+COMP_016,Aggressive Growth,Distress Signal,Moved from Aggressive Growth to Distress Signal
+COMP_017,Distress Signal,Conservative,Moved from Distress Signal to Conservative
+COMP_018,Erratic,Capital Returner,Moved from Erratic to Capital Returner
+COMP_020,Deleveraging,Capital Returner,Moved from Deleveraging to Capital Returner
+COMP_021,Conservative,Erratic,Moved from Conservative to Erratic
+COMP_022,Aggressive Growth,Conservative,Moved from Aggressive Growth to Conservative
+COMP_023,Dividend Payer,Capital Returner,Moved from Dividend Payer to Capital Returner
+COMP_024,Erratic,Distress Signal,Moved from Erratic to Distress Signal
+COMP_025,Distress Signal,Reinvestor,Moved from Distress Signal to Reinvestor
+COMP_027,Conservative,Erratic,Moved from Conservative to Erratic
+COMP_028,Dividend Payer,Aggressive Growth,Moved from Dividend Payer to Aggressive Growth
+COMP_030,Distress Signal,Aggressive Growth,Moved from Distress Signal to Aggressive Growth
+COMP_031,Aggressive Growth,Dividend Payer,Moved from Aggressive Growth to Dividend Payer
+COMP_032,Reinvestor,Capital Returner,Moved from Reinvestor to Capital Returner
+COMP_033,Distress Signal,Aggressive Growth,Moved from Distress Signal to Aggressive Growth
+COMP_034,Dividend Payer,Erratic,Moved from Dividend Payer to Erratic
+COMP_035,Conservative,Dividend Payer,Moved from Conservative to Dividend Payer
+COMP_036,Aggressive Growth,Reinvestor,Moved from Aggressive Growth to Reinvestor
+COMP_038,Reinvestor,Distress Signal,Moved from Reinvestor to Distress Signal
+COMP_039,Reinvestor,Distress Signal,Moved from Reinvestor to Distress Signal
+COMP_040,Deleveraging,Aggressive Growth,Moved from Deleveraging to Aggressive Growth
+COMP_041,Deleveraging,Reinvestor,Moved from Deleveraging to Reinvestor
+COMP_042,Capital Returner,Aggressive Growth,Moved from Capital Returner to Aggressive Growth
+COMP_043,Dividend Payer,Capital Returner,Moved from Dividend Payer to Capital Returner
+COMP_044,Erratic,Aggressive Growth,Moved from Erratic to Aggressive Growth
+COMP_045,Distress Signal,Reinvestor,Moved from Distress Signal to Reinvestor
+COMP_046,Distress Signal,Reinvestor,Moved from Distress Signal to Reinvestor
+COMP_047,Erratic,Capital Returner,Moved from Erratic to Capital Returner
+COMP_048,Capital Returner,Reinvestor,Moved from Capital Returner to Reinvestor
+COMP_049,Conservative,Erratic,Moved from Conservative to Erratic
+COMP_050,Conservative,Reinvestor,Moved from Conservative to Reinvestor
+COMP_051,Capital Returner,Distress Signal,Moved from Capital Returner to Distress Signal
+COMP_052,Conservative,Erratic,Moved from Conservative to Erratic
+COMP_053,Deleveraging,Erratic,Moved from Deleveraging to Erratic
+COMP_054,Distress Signal,Capital Returner,Moved from Distress Signal to Capital Returner
+COMP_055,Capital Returner,Deleveraging,Moved from Capital Returner to Deleveraging
+COMP_056,Distress Signal,Deleveraging,Moved from Distress Signal to Deleveraging
+COMP_057,Erratic,Reinvestor,Moved from Erratic to Reinvestor
+COMP_058,Reinvestor,Erratic,Moved from Reinvestor to Erratic
+COMP_060,Aggressive Growth,Deleveraging,Moved from Aggressive Growth to Deleveraging
+COMP_061,Deleveraging,Reinvestor,Moved from Deleveraging to Reinvestor
+COMP_062,Capital Returner,Deleveraging,Moved from Capital Returner to Deleveraging
+COMP_064,Reinvestor,Dividend Payer,Moved from Reinvestor to Dividend Payer
+COMP_067,Distress Signal,Reinvestor,Moved from Distress Signal to Reinvestor
+COMP_068,Reinvestor,Distress Signal,Moved from Reinvestor to Distress Signal
+COMP_069,Distress Signal,Capital Returner,Moved from Distress Signal to Capital Returner
+COMP_070,Conservative,Reinvestor,Moved from Conservative to Reinvestor
+COMP_071,Dividend Payer,Erratic,Moved from Dividend Payer to Erratic
+COMP_072,Dividend Payer,Distress Signal,Moved from Dividend Payer to Distress Signal
+COMP_073,Reinvestor,Dividend Payer,Moved from Reinvestor to Dividend Payer
+COMP_074,Dividend Payer,Reinvestor,Moved from Dividend Payer to Reinvestor
+COMP_075,Aggressive Growth,Erratic,Moved from Aggressive Growth to Erratic
+COMP_076,Dividend Payer,Capital Returner,Moved from Dividend Payer to Capital Returner
+COMP_077,Distress Signal,Capital Returner,Moved from Distress Signal to Capital Returner
+COMP_078,Distress Signal,Conservative,Moved from Distress Signal to Conservative
+COMP_079,Capital Returner,Erratic,Moved from Capital Returner to Erratic
+COMP_080,Distress Signal,Aggressive Growth,Moved from Distress Signal to Aggressive Growth
+COMP_081,Capital Returner,Deleveraging,Moved from Capital Returner to Deleveraging
+COMP_083,Aggressive Growth,Erratic,Moved from Aggressive Growth to Erratic
+COMP_084,Erratic,Conservative,Moved from Erratic to Conservative
+COMP_085,Capital Returner,Deleveraging,Moved from Capital Returner to Deleveraging
+COMP_087,Conservative,Reinvestor,Moved from Conservative to Reinvestor
+COMP_088,Reinvestor,Deleveraging,Moved from Reinvestor to Deleveraging
+COMP_089,Distress Signal,Aggressive Growth,Moved from Distress Signal to Aggressive Growth
+COMP_090,Dividend Payer,Capital Returner,Moved from Dividend Payer to Capital Returner
+COMP_091,Erratic,Conservative,Moved from Erratic to Conservative
+COMP_092,Distress Signal,Deleveraging,Moved from Distress Signal to Deleveraging

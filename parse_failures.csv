@@ -1,0 +1,6 @@
+company_id,metric_type,raw_text
+COMP_004,compounded_sales_growth,Bad Data
+COMP_004,compounded_profit_growth,N/A
+COMP_004,stock_price_cagr,Missing
+COMP_004,roe,10 Yr: 20%
+COMP_005,compounded_profit_growth,5 Yrs: 10%
