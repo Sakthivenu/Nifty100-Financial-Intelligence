@@ -1,0 +1,2 @@
+run-etl:
+	python scripts/load_data.py
